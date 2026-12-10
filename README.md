@@ -1,4 +1,4 @@
-# 📚 DocuRAG — Intelligent PDF Question Answering System
+# 📚 DocuRAG — Intelligent PDF Question Answering Systemm
 
 *DocuRAG* is a Retrieval-Augmented Generation (RAG) application that allows users to upload PDF documents and ask questions using natural language. It extracts and chunks document content, converts the chunks into semantic embeddings, retrieves the most relevant information using vector similarity search, and uses an LLM to generate context-grounded answers.
 
